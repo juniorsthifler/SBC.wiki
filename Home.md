@@ -25,3 +25,6 @@
  - Los datos se pueden combinar de forma flexible entre conjuntos de conjuntos de conjuntos de datos (por ejemplo, encontrar todas las escuelas religiosas en áreas censales con valores altos para los indicadores nacionales relacionados con la tolerancia religiosa). Los datos estadísticos se convierten en una parte integral de la red más amplia de datos vinculados.
  - Para los editores que actualmente solo ofrecen archivos estáticos, la publicación como datos vinculados ofrece un medio de publicación flexible, no propietario y legible por máquina que admite una API web lista para usar para el acceso mediante programación.
   -Permite la reutilización de herramientas y componentes estandarizados.
+
+# Grafo resultante Covid-19
+![](https://raw.githubusercontent.com/juniorsthifler/SBC/master/GraphDB-Nodos-Covid-19.jpeg)
