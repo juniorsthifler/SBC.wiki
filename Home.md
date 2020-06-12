@@ -1,6 +1,6 @@
 # Universidad Técnica Particular de Loja
-## Proyecto Covid-19
-## Integrantes: Cristian Macas - Marlon Pizarro - Junior Vásquez
+* ## Proyecto Covid-19
+* ## Integrantes: Cristian Macas - Marlon Pizarro - Junior Vásquez
 
 # The RDF Data Cube Vocabulary
 ![](https://www.w3.org/TR/vocab-data-cube/images/qb-fig1.png)
